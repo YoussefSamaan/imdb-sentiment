@@ -29,6 +29,14 @@ Read across a row to see where that query token places weight. The first row sho
 
 The original report recorded 84.012% for Naive Bayes and 91.844% for XLNet. The transformer results and attention matrices come from the coursework. The new runs cover the four lightweight classifiers above.
 
+## Does the count model match scikit-learn?
+
+Both implementations classified **20,358 of 25,000 reviews correctly (81.432%)**. They agreed on every label across all five review-length groups, including the 4,642 mistakes. Replacing the counting code alone did not fix any errors.
+
+I used the official split, the same tokenizer, raw token counts, a training-only vocabulary, empirical class priors and add-one smoothing. The check compares every token’s learned log odds with scikit-learn’s MultinomialNB before comparing predictions. The TF-IDF benchmark elsewhere in this project changes the features and answers a separate question.
+
+[Comparison code](compare.py) · [Results by review length](results/comparison.csv)
+
 ## Reproduce with Python 3.12
 
 Run from the project root on macOS or Linux.
@@ -41,6 +49,7 @@ python -m pytest -q
 curl -fL https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz -o imdb.tar.gz
 python sentiment.py imdb.tar.gz
 python scratch.py imdb.tar.gz
+python compare.py imdb.tar.gz
 python analyze.py imdb.tar.gz
 ```
 

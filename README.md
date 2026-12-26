@@ -10,6 +10,8 @@ The median review contains 164 tokens under the count model’s tokenizer. TF-ID
 
 ## From counts to a decision
 
+![Test accuracy for four classifiers on 25,000 IMDb reviews](results/chart.svg)
+
 The [handwritten classifier](scratch.py) counts words separately for positive and negative reviews. Adding one to each count keeps unseen class frequencies from becoming zero. Prediction starts with the class prior and adds the log probability ratio for each known word. This makes the calculation easy to inspect, but reversing the order of the words leaves the score unchanged.
 
 | Features | Classifier | Test accuracy |

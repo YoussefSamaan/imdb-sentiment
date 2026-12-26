@@ -1,0 +1,4 @@
+train 25000 test 25000 features 40000
+MultinomialNB accuracy 0.83476 macro-F1 0.83425
+LogisticRegression accuracy 0.88896 macro-F1 0.88896
+LinearSVC accuracy 0.87736 macro-F1 0.87735

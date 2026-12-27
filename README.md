@@ -1,6 +1,6 @@
 # IMDb sentiment classification
 
-**Does a longer review make sentiment easier to predict?** I revisited our text classification project by grouping 25,000 held-out reviews by length and comparing a count-based model with a TF-IDF classifier.
+I grouped 25,000 held-out IMDb reviews by length and compared a count-based Naive Bayes model with a TF-IDF classifier to see how accuracy varied with review length.
 
 [Original algorithms](research/implementation.md) · [Class report](research/writeup.pdf) · [Naive Bayes from scratch](scratch.py) · [Analysis](analyze.py)
 
@@ -57,6 +57,6 @@ python analyze.py imdb.tar.gz
 
 ## About this project
 
-This is a revisit of a project I worked on at McGill University in COMP 551 with Maxim Boucher and Allison Mazurek. I implemented Naive Bayes, the MLP and BERT attention extraction, helped implement BERT and contributed to the write-up.
+I worked on this project in COMP 551 at McGill University with Maxim Boucher and Allison Mazurek. I implemented Naive Bayes, the MLP and BERT attention extraction, helped implement BERT and contributed to the write-up.
 
-The [original class write-up](research/writeup.pdf) and [submitted notebooks](research/notebooks/) are preserved as submitted. The Python scripts, tests and new figures are a later revisit. The installation steps above apply to those scripts. The notebooks retain their original paths and environment assumptions.
+The [original class write-up](research/writeup.pdf) and [submitted notebooks](research/notebooks/) are preserved as submitted. I added the Python scripts, tests and figures after the course. The installation steps above apply to those scripts. The notebooks retain their original paths and environment assumptions.
